@@ -1,10 +1,10 @@
-# MONOLITH
+# ECHOLITH
 
 **Neo-Noir cross-platform music player and real-time audio laboratory.**
 
-🌐 **Web App:** [https://monolith-audio.web.app/](https://monolith-audio.web.app/)  
-📖 **Features & Overview:** [https://monolith-audio.web.app/about/](https://monolith-audio.web.app/about/)  
-⬇️ **Latest Downloads (Windows / Android / iOS):** [Releases](https://github.com/FeriKO-tech/monolith-releases/releases/latest)
+🌐 **Web App:** [https://echolith.web.app//](https://echolith.web.app/)  
+📖 **Features & Overview:** [https://echolith.web.app/about/](https://echolith.web.app/about/)  
+⬇️ **Latest Downloads (Windows / Android / iOS):** [Releases](https://github.com/FeriKO-tech/echolith-releases/releases/latest)
 
 ---
 
@@ -21,19 +21,19 @@
 
 ## Downloads
 
-This repository hosts official compiled builds for **MONOLITH**:
+This repository hosts official compiled builds for **ECHOLITH**:
 
 | Platform | Package | Link |
 | :--- | :--- | :--- |
-| **Web / PWA** | Instant browser app (no install required) | [Open MONOLITH Web](https://monolith-audio.web.app/) |
-| **Windows** | Desktop installer (`.exe`) | [Download Latest Release](https://github.com/FeriKO-tech/monolith-releases/releases/latest) |
-| **Android** | Mobile package (`.apk`) | [Download Latest Release](https://github.com/FeriKO-tech/monolith-releases/releases/latest) |
-| **iOS** | PWA (Safari → Add to Home Screen) / `.ipa` | [Open Web](https://monolith-audio.web.app/) · [Releases](https://github.com/FeriKO-tech/monolith-releases/releases/latest) |
+| **Web / PWA** | Instant browser app (no install required) | [Open MONOLITH Web](https://echolith.web.app/) |
+| **Windows** | Desktop installer (`.exe`) | [Download Latest Release](https://github.com/FeriKO-tech/echolith-releases/releases/latest) |
+| **Android** | Mobile package (`.apk`) | [Download Latest Release](https://github.com/FeriKO-tech/echolith-releases/releases/latest) |
+| **iOS** | PWA (Safari → Add to Home Screen) / `.ipa` | [Open Web](https://echolith.web.app/) · [Releases](https://github.com/FeriKO-tech/echolith-releases/releases/latest) |
 
 ---
 
 ## Links
 
-- **Official Website:** https://monolith-audio.web.app/
-- **About & FAQ:** https://monolith-audio.web.app/about/
-- **AI / LLM Index (`llms.txt`):** https://monolith-audio.web.app/llms.txt
+- **Official Website:** https://echolith.web.app/
+- **About & FAQ:** https://echolith.web.app/about/
+- **AI / LLM Index (`llms.txt`):** https://echolith.web.app/llms.txt
