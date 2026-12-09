@@ -25,7 +25,7 @@ This repository hosts official compiled builds for **ECHOLITH**:
 
 | Platform | Package | Link |
 | :--- | :--- | :--- |
-| **Web / PWA** | Instant browser app (no install required) | [Open MONOLITH Web](https://echolith.web.app/) |
+| **Web / PWA** | Instant browser app (no install required) | [Open ECHOLITH Web](https://echolith.web.app/) |
 | **Windows** | Desktop installer (`.exe`) | [Download Latest Release](https://github.com/FeriKO-tech/echolith-releases/releases/latest) |
 | **Android** | Mobile package (`.apk`) | [Download Latest Release](https://github.com/FeriKO-tech/echolith-releases/releases/latest) |
 | **iOS** | PWA (Safari → Add to Home Screen) / `.ipa` | [Open Web](https://echolith.web.app/) · [Releases](https://github.com/FeriKO-tech/echolith-releases/releases/latest) |
