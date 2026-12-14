@@ -1,0 +1,35 @@
+{
+  "name": "ECHOLITH Official",
+  "identifier": "app.echolith.source",
+  "subtitle": "Free Neo-Noir music player & DSP Audio Lab",
+  "iconURL": "https://echolith.web.app/icons/icon-512.png",
+  "website": "https://echolith.web.app",
+  "tintColor": "#8B5CF6",
+  "apps": [
+    {
+      "name": "ECHOLITH",
+      "bundleIdentifier": "app.monolith.audio",
+      "developerName": "ECHOLITH",
+      "subtitle": "Free Neo-Noir music player & DSP Audio Lab",
+      "localizedDescription": "Cross-platform Neo-Noir music player and live Web Audio DSP Lab with 10-band EQ, 3D visualizers, synced lyrics, Jam rooms, offline caching, and native iOS background playback.",
+      "iconURL": "https://echolith.web.app/icons/icon-512.png",
+      "tintColor": "#8B5CF6",
+      "category": "music",
+      "versions": [
+        {
+          "version": "3.4.3",
+          "date": "2026-12-14T10:17:40Z",
+          "localizedDescription": "ECHOLITH v3.4.3: free Neo-Noir music player and live DSP Audio Lab with iOS background playback, OLED Edge Mode, synced lyrics, and offline cache.",
+          "downloadURL": "https://github.com/FeriKO-tech/echolith-releases/releases/download/v3.4.3/ECHOLITH-ios-unsigned.ipa",
+          "size": 658248,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
