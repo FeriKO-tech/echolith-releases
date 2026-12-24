@@ -17,6 +17,14 @@
       "category": "music",
       "versions": [
         {
+          "version": "3.8.0",
+          "date": "2026-12-24T10:23:00Z",
+          "localizedDescription": "ECHOLITH v3.8.0: free Neo-Noir music player and live DSP Audio Lab with iOS background playback, OLED Edge Mode, synced lyrics, and offline cache.",
+          "downloadURL": "https://github.com/FeriKO-tech/echolith-releases/releases/download/v3.8.0/ECHOLITH-ios-unsigned.ipa",
+          "size": 749720,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.7.0",
           "date": "2026-12-23T23:21:00Z",
           "localizedDescription": "ECHOLITH v3.7.0: free Neo-Noir music player and live DSP Audio Lab with iOS background playback, OLED Edge Mode, synced lyrics, and offline cache.",
